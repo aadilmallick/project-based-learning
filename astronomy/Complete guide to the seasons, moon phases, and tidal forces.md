@@ -92,10 +92,17 @@ For example, why do fall and spring feel roughly the same, having the same weath
 
 If perihelion and aphelion form 180 degree angles with sun, we can think of the peak of fall and the peak of spring as the halfway points between winter and summer. What's half of 180? - 90 degrees.
 
+A really important thing to keep in mind is that we humans put the arbitrary measurement of the earth making 0 degree angle with the sun based on these two assumptions:
+
+1. The earth has a low eccentricity orbit, so for simplicity, we can treat it as a circular orbit instead of elliptical.
+2. We state 0 degrees (the start of the circle) as being when the north pole of the earth points directly
+
+![](https://i.imgur.com/DOXxRMS.jpeg)
 
 
+Let's dissect this diagram piece by piece, because it's really important.
 
-Let's say we're at aphelion, making it the peak of summer. Now we're on ou
+1. We start off at summer, at 0 degrees, where the north pole is pointing directly towards the sun.
 
 
 However, fall is the gradual change from summer to winter, meaning that the northern hemisphere starts pointing away from the sun, losing heat, while the southern hemisphere starts pointing towards the sun, gaining heat. 
