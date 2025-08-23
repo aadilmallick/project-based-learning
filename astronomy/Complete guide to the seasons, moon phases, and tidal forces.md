@@ -52,6 +52,14 @@ When the earth is at aphelion, it forms an 180 degree angle with the sun necessa
 This geometry of angles will become very important later on, but for now just look at how the north pole is tilted 23.5 degrees and is pointing essentially directly towards the sun. 
 
 The northern hemisphere hogs all the warmth while the southern hemisphere gets less direct access.
+
+
+![](https://i.imgur.com/YAszVvE.jpeg)
+
+Even though the earth completes a rotation on its axis once every 24 hours, the tilt is not changing. The entire world goes through the normal day and night cycle, but the northern hemisphere is pointing towards the sun, thus hogging the heat, while the southern hemisphere is pointed generally away from the sun, retaining less heat.
+
+From this we can also der
+
 ### Solstices and equinoxes
 
 ### A little experiment
