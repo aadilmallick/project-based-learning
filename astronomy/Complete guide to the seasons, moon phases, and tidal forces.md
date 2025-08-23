@@ -95,7 +95,7 @@ If perihelion and aphelion form 180 degree angles with sun, we can think of the 
 A really important thing to keep in mind is that we humans put the arbitrary measurement of the earth making 0 degree angle with the sun based on these two assumptions:
 
 1. The earth has a low eccentricity orbit, so for simplicity, we can treat it as a circular orbit instead of elliptical.
-2. We state 0 degrees (the start of the circle) as being when the north pole of the earth points directly
+2. We state 0 degrees (the start of the circle) as being when the north pole of the earth points directly towards the sun (America-centrist, I know) in a horizontal, straight line.
 
 ![](https://i.imgur.com/DOXxRMS.jpeg)
 
@@ -103,6 +103,8 @@ A really important thing to keep in mind is that we humans put the arbitrary mea
 Let's dissect this diagram piece by piece, because it's really important.
 
 1. We start off at summer, at 0 degrees, where the north pole is pointing directly towards the sun.
+2. We orbit around the sun until we reach the peak of fall, where the north pole forms a 90 degree angle from the sun. This necessarily means the south pole is also forming a 90 degree angle from the sun. As I hope I've illustrated sufficiently, since neither pole is tilted towards or away from the sun, both hemispheres get equal exposure to the sun and thus get similar weather.
+3. Fall progresses into winter, where this time the south pole points directly towards the sun in a straight line. Here the southern hemisphere gets more sun exposure and becomes warmer, while the northern hemisphere gets less exposure and becomes colder.
 
 
 However, fall is the gradual change from summer to winter, meaning that the northern hemisphere starts pointing away from the sun, losing heat, while the southern hemisphere starts pointing towards the sun, gaining heat. 
