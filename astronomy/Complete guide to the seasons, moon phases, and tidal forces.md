@@ -92,7 +92,11 @@ For example, why do fall and spring feel roughly the same, having the same weath
 
 However, fall is the gradual change from summer to winter, meaning that the northern hemisphere starts pointing away from the sun, losing heat, while the southern hemisphere starts pointing towards the sun, gaining heat. 
 
-Although these two seasons feel roughly the same due to the angles they make with the sun and earth.
+Spring is the gradual change from winter to summer, meaning that the northern hemisphere starts pointing towards the sun, losing heat, while the southern hemisphere starts pointing towards the sun, gaining heat. 
+
+We can lay out a rough map of how the seasons function, based on the northern hemisphere:
+
+- **winter**: the peak of winter starts at perihelion, 
 
 ### The day-night cycle
 
@@ -110,4 +114,10 @@ Let's start with our two most important points in the orbit:
  -  **perihelion**: at perihelion the north pole is pointing directly away from the sun while the south pole points directly towards the sun. 
 	 - For the days/weeks before and after this point, the entire southern hemisphere gets perpetual day and the entire northern hemisphere gets perpetual nighttime.
 
+
+## The phases of the moon
+
+### Naming the phases
+
+### The rise from east to west - calculating rising and setting times
 
