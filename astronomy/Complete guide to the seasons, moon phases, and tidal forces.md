@@ -86,9 +86,11 @@ Just remember:
 
 Obviously the earth circles the sun in an elliptical fashion, not just hanging out at aphelion or perihelion. Let's think of aphelion as the peak of summer and perihelion as the peak of winter.
 
-Therfore can think of the 4 seasons as a gradual merging between summer to winter, either building up to aphelion or perihelion or dying down from them.
+Therefore we can think of the 4 seasons as a gradual merging between summer to winter, either building up to aphelion or perihelion or dying down from them.
 
 For example, why do fall and spring feel roughly the same, having the same weather? Well it's because they're geometrically the same.
+
+If perihelion and aphelion form 180 degree angles with sun, we can think of the peak of fall and the peak of spring as the halfway points between winter and summer. What's half of 180? - 90 degrees
 
 However, fall is the gradual change from summer to winter, meaning that the northern hemisphere starts pointing away from the sun, losing heat, while the southern hemisphere starts pointing towards the sun, gaining heat. 
 
@@ -96,7 +98,12 @@ Spring is the gradual change from winter to summer, meaning that the northern he
 
 We can lay out a rough map of how the seasons function, based on the northern hemisphere:
 
-- **winter**: the peak of winter starts at perihelion. As winter progresses into spring, the northern hemisphere starts getting more exposure to the sun while the southern hemisphere get
+- **winter**: the peak of winter starts at perihelion. As winter progresses into spring, the northern hemisphere starts gaining more exposure to the sun.
+- **spring**: The northern hemisphere is now getting more warmth than the southern hemisphere, building up until summer.
+- **summer**: the peak of summer starts at aphelion. As summer progresses into fall, the southern hemisphere gets more exposure to the sun.
+- **fall**: The southern hemisphere is now getting more warmth than the northern hemisphere, building up until winter.
+
+Think of winter and summer as the turning points for the temperature trends of each hemisphere, and fall and spring just as buildups to a middle point and continuing to go from there until they reach perihelion and aphelion again.
 ### The day-night cycle
 
 
