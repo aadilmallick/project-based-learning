@@ -90,7 +90,9 @@ Therefore we can think of the 4 seasons as a gradual merging between summer to w
 
 For example, why do fall and spring feel roughly the same, having the same weather? Well it's because they're geometrically the same.
 
-If perihelion and aphelion form 180 degree angles with sun, we can think of the peak of fall and the peak of spring as the halfway points between winter and summer. What's half of 180? - 90 degrees
+If perihelion and aphelion form 180 degree angles with sun, we can think of the peak of fall and the peak of spring as the halfway points between winter and summer. What's half of 180? - 90 degrees.
+
+
 
 However, fall is the gradual change from summer to winter, meaning that the northern hemisphere starts pointing away from the sun, losing heat, while the southern hemisphere starts pointing towards the sun, gaining heat. 
 
