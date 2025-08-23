@@ -76,7 +76,15 @@ Here is something extremely important to note: notice how we essentially just mo
 
 Just remember:
 
+- **incorrect**: the northern hemisphere always pointing towards the sun is *incorrect* because that would mean the earth is tidally locked to the sun. This orientation would lead to having perpetual summer for the northern hemisphere and perpetual winter for the southern. This is not the case. We do have seasons, therefore it must the 2nd version.
+- **correct**: The earth's tilt does not change as it orbits around the sun.
 
+
+![](https://i.imgur.com/ehglJxJ.jpeg)
+
+**between aphelion and perihelion**
+
+Now that we can perfectly visualize how it's summer at aphelion and winter at perihelion (for th)
 
 ### The day-night cycle
 
