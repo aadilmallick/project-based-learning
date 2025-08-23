@@ -84,7 +84,15 @@ Just remember:
 
 **between aphelion and perihelion**
 
-Now that we can perfectly visualize how it's summer at aphelion and winter at perihelion (for th)
+Obviously the earth circles the sun in an elliptical fashion, not just hanging out at aphelion or perihelion. Let's think of aphelion as the peak of summer and perihelion as the peak of winter.
+
+Therfore can think of the 4 seasons as a gradual merging between summer to winter, either building up to aphelion or perihelion or dying down from them.
+
+For example, why do fall and spring feel roughly the same, having the same weather? Well it's because they're geometrically the same.
+
+However, fall is the gradual change from summer to winter, meaning that the northern hemisphere starts pointing away from the sun, losing heat, while the southern hemisphere starts pointing towards the sun, gaining heat. 
+
+Although these two seasons feel roughly the same due to the angles they make with the sun and earth.
 
 ### The day-night cycle
 
