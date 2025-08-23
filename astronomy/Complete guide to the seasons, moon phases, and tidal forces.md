@@ -51,7 +51,6 @@ When the earth is at aphelion, it forms an 180 degree angle with the sun necessa
 
 This geometry of angles will become very important later on, but for now just look at how the north pole is tilted 23.5 degrees and is pointing essentially directly towards the sun. 
 
-
 The northern hemisphere hogs all the warmth while the southern hemisphere gets less direct access.
 ### Solstices and equinoxes
 
