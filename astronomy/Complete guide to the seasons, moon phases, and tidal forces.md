@@ -94,6 +94,10 @@ If perihelion and aphelion form 180 degree angles with sun, we can think of the 
 
 
 
+
+Let's say we're at aphelion, making it the peak of summer. Now we're on ou
+
+
 However, fall is the gradual change from summer to winter, meaning that the northern hemisphere starts pointing away from the sun, losing heat, while the southern hemisphere starts pointing towards the sun, gaining heat. 
 
 Spring is the gradual change from winter to summer, meaning that the northern hemisphere starts pointing towards the sun, losing heat, while the southern hemisphere starts pointing towards the sun, gaining heat. 
