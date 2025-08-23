@@ -96,8 +96,7 @@ Spring is the gradual change from winter to summer, meaning that the northern he
 
 We can lay out a rough map of how the seasons function, based on the northern hemisphere:
 
-- **winter**: the peak of winter starts at perihelion, 
-
+- **winter**: the peak of winter starts at perihelion. As winter progresses into spring, the northern hemisphere starts getting more exposure to the sun while the southern hemisphere get
 ### The day-night cycle
 
 
