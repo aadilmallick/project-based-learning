@@ -58,7 +58,21 @@ The northern hemisphere hogs all the warmth while the southern hemisphere gets l
 
 Even though the earth completes a rotation on its axis once every 24 hours, the tilt is not changing. The entire world goes through the normal day and night cycle, but the northern hemisphere is pointing towards the sun, thus hogging the heat, while the southern hemisphere is pointed generally away from the sun, retaining less heat.
 
-From this we can also der
+From this we can also derive why the equator has the same tropical weather year-round: areas around the equator point towards the sun at the same geometry year round, meaning it receives the same amount of heat year-round.
+
+**perihelion**
+
+Moving on to how the seasons change when the earth is at perihelion in its orbit. 
+
+
+![](https://i.imgur.com/mqokADD.jpeg)
+
+The exact opposite happens here. Now the southern hemisphere is pointing generally towards the sun while the northern hemisphere is pointing generally away.
+
+- Summer for southern hemisphere
+- Winter for northern hemisphere.
+
+
 
 ### Solstices and equinoxes
 
