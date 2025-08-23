@@ -105,11 +105,14 @@ Let's dissect this diagram piece by piece, because it's really important.
 1. We start off at summer, at 0 degrees, where the north pole is pointing directly towards the sun.
 2. We orbit around the sun until we reach the peak of fall, where the north pole forms a 90 degree angle from the sun. This necessarily means the south pole is also forming a 90 degree angle from the sun. As I hope I've illustrated sufficiently, since neither pole is tilted towards or away from the sun, both hemispheres get equal exposure to the sun and thus get similar weather.
 3. Fall progresses into winter, where this time the south pole points directly towards the sun in a straight line. Here the southern hemisphere gets more sun exposure and becomes warmer, while the northern hemisphere gets less exposure and becomes colder.
+4. Winter progress into the peak of spring, where we arrive into the exact same situation that we had back in fall - both hemispheres get equal sun exposure and thus similar weather. However, the trends are different here.
+5. As spring progresses into summer, the northern hemisphere starts getting more sun exposure than the southern hemisphere
 
 
-However, fall is the gradual change from summer to winter, meaning that the northern hemisphere starts pointing away from the sun, losing heat, while the southern hemisphere starts pointing towards the sun, gaining heat. 
+From this diagram we can see that fall and spring have similar weather but different trends:
 
-Spring is the gradual change from winter to summer, meaning that the northern hemisphere starts pointing towards the sun, losing heat, while the southern hemisphere starts pointing towards the sun, gaining heat. 
+- **fall** is the gradual change from summer to winter, meaning that the northern hemisphere starts pointing away from the sun, losing heat, while the southern hemisphere starts pointing towards the sun, gaining heat. 
+- **Spring** is the gradual change from winter to summer, meaning that the northern hemisphere starts pointing towards the sun, losing heat, while the southern hemisphere starts pointing towards the sun, gaining heat. 
 
 We can lay out a rough map of how the seasons function, based on the northern hemisphere:
 
