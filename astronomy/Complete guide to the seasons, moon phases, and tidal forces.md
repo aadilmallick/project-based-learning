@@ -72,6 +72,13 @@ The exact opposite happens here. Now the southern hemisphere is pointing general
 - Summer for southern hemisphere
 - Winter for northern hemisphere.
 
+Here is something extremely important to note: notice how we essentially just moved the earth around, not flipping or mirroring it horizontally. This is a necessary fact that will help us visualize how the sun affects the earth's seasonality anywhere in its orbit.
+
+Just remember:
+
+
+
+### The day-night cycle
 
 
 ### Solstices and equinoxes
