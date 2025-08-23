@@ -29,7 +29,7 @@ Great thinking, but the actual results turn out to be the exact opposite.
 
 If it's somehow colder in winter (I'm talking about the North hemisphere's representative America here, nobody else cares about any other countries) when the earth is closer to the sun, and hotter in summer when we're farther away, this seemingly obvious logic is extremely wrong.
 
-Rather, the seasons depend on earth's tilt:
+Rather, the seasons depend on earth's tilt.
 ### Earth's tilt
 
 Earth is not an upright sphere as emojis would have you believe. Toy globes do get it right, though - earth is tilted 23.5 degrees, and rotates on that axis.
@@ -42,6 +42,28 @@ here's the TLDR:
 However, compartmentalizing the earth's orbit, tilt, and rotation on its axis is not an easy task. Let's start off with just visualizing how the earth looks at aphelion and perihelion:
 
 
+**aphelion**
 
+
+![earth at aphelion](https://i.imgur.com/Gw8EQOe.jpeg)
+
+When the earth is at aphelion, it forms an 180 degree angle with the sun necessarily, since it's at the farthest spot in its orbit from the sun. 
+
+This geometry of angles will become very important later on, but for now just look at how the north pole is tilted 23.5 degrees and is pointing essentially directly towards the sun. 
+
+
+The northern hemisphere hogs all the warmth while the southern hemisphere gets less direct access.
 ### Solstices and equinoxes
+
+### A little experiment
+
+What if the earth had a 90 degree tilt, meaning it was completely sideways and rotates horizontally like a kebab skewer rolling down a hill?
+
+Let's start with our two most important points in the orbit:
+
+ - **aphelion**: at aphelion the north pole is pointing directly towards the sun. 
+	 - For the days/weeks before and after this point, the entire northern hemisphere gets perpetual day and the entire southern hemisphere gets perpetual nighttime.
+ -  **perihelion**: at perihelion the north pole is pointing directly away from the sun while the south pole points directly towards the sun. 
+	 - For the days/weeks before and after this point, the entire southern hemisphere gets perpetual day and the entire northern hemisphere gets perpetual nighttime.
+
 
