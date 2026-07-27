@@ -1,0 +1,322 @@
+Hello, everybody.
+Thank you for tuning in to this, online lecture, this video recording. So today we're gonna talk about some of the stuff
+That we were working on last time. We're gonna finish up.
+The notions of what it means for a set to be countable, and we're going to do that by talking about some countably infinite sets.
+So, when we were last left off.
+we had come up with a couple ideas. Let's recall…
+We say a set… is countable.
+if… the search… is finite.
+Or Countably Infinite?
+In particular, a set… is finite…
+If and only if there exists a bijection.
+with N… For some… natural numbers.
+A search is… Countably infinite.
+If and only if there exists…
+And this is what we showed at the end of class. There exists a surge action.
+From N onto S.
+And that's where we left off.
+There's a couple interesting propositions to be had here.
+a subset of accountable set.
+is countable.
+And the proof here is just…
+Suppose S is a subset.
+of A…
+Where A is… Countable.
+If S is not the empty set.
+Then there is…
+No, sorry, up here I said countably infinite, that's not what I meant.
+If this is not it, then there is a surge action.
+N is surjected.
+Onto, S…
+Via the surge action.
+And onto A.
+And the surrojection of A onto S…
+Where elements of A are sent to themselves.
+This is a proof sketch, this is not a full exact proof, but this is the idea.
+And this is gonna be the…
+And this is going to be the strategy for a lot of the proofs that we're going to be showing today.
+If we can project the set.
+sorry, if we can make some sort of surjection from N, then we can track that surjection through a series of maps that we can come up with ourselves until we eventually end up with a surjection from N into A.
+There's a couple interesting results, which I'm not gonna go into depth and prove here, but which are nonetheless kind of cool. Proposition 1311 says that…
+every infinite set.
+contains… an infinite…
+countable… subset.
+And, set… is… infinites.
+If and only if… It contains… a proper… Subsess.
+Which is… Also in Finish.
+The word proper here is informing us that the subset, which we are defining, must be of the form where it is not the whole set.
+So…
+We wouldn't say the natural numbers are a proper subset of themselves. No set is a proper subset of itself. It must have some elements which are not present.
+And the superset. Sorry. It must be missing some elements from the superset.
+Okay.
+So with all that out of the way.
+Let's prove that there are other accountable subsets.
+So the classic example.
+Is the integers.
+the integers…
+are countable.
+They're notably countably infinite. The integers are infinite,
+The natural numbers are infinite, and the natural numbers are a subset of the integers. So, that is certainly true.
+How do we do this? How do we show that this is true? Well, we need to make a surge action.
+from N to Z.
+So… Consider the function.
+P.
+N.
+Which takes as input a natural number.
+and… Maps into the integers.
+Define phi of n… As follows.
+If n is even, We want to do N over 2.
+And if n is odd.
+We want to do negative N minus 1 over 2.
+Let's talk about this function.
+The function is well defined.
+Since N… Cannot be… Both even.
+And odd.
+Moreover, it's injective.
+Since… Odd values… Oh, and… Get mapped.
+to zero.
+And negative values.
+Whereas even numbers…
+Are sent to positive values.
+I should also note, when I said it was well-defined, I neglected to mention, if n is even, then n over 2 is an integer. If n is odd, then n minus 1 is even, so n-1 over 2 is an integer.
+Also, this function is surjected.
+Why?
+Fee of 1.
+is zero.
+V of Z…
+For… A, less than 0.
+Fee of,
+What's gonna get mapped to A? It'll be…
+2a plus 1.
+negative?
+equals A… And 2A plus 1, negative 3.
+Is guaranteed to be positive.
+Moreover, for… A is greater than zero.
+P of, 2A.
+Equals it.
+Okay.
+Where do we go from here?
+The integers are countable.
+That's great.
+And that's probably the most unintuitive of the first results.
+Why does it feel unintuitive? Well, there feels like there must be more integers than there are natural numbers.
+Right, so there are… Some natural numbers, and they are a strict subset of the integers.
+So it really feels like there should be more of the integers than the natural numbers, but when you get to infinity, these kinds of intuitions fail to work.
+So this isn't that big a jump, realistically. The integers to the naturals, they feel kind of the same. There are natural numbers, and then there are the negative natural numbers, and then there's zero, you put that together, you get the integers.
+The next jump we're going to make is probably a little more extreme.
+And a little less obvious.
+So… And we're not gonna fully appreciate what's going on with it at first, but here it is.
+Proposition.
+Z cross Z.
+is countable.
+So this is the Cartesian product, Z cross Z.
+This is the set of ordered pairs, A, B,
+Where A and B are both elements of the integers.
+Notably, the Z cross Z also feels like it should be bigger than Z.
+In fact, it should be, infinitely bigger than Z.
+Because what you've taken is you've taken all the elements of Z, and you can assign them one particular element of the integers, and you can do that infinitely many times.
+It feels like it should be infinite… infinity squared.
+Because it's, you know, the size of the integers times the size of the integers.
+But we're gonna show here that they're the same infinite.
+So there's two different proofs of these.
+One is extremely elegant.
+One is direct.
+So… Here's the elegant solution.
+What we're doing here is called a Cantor diagonalization argument.
+Basically, you set up your… You're set.
+And you, write it in an order.
+Visually.
+So we're gonna represent Z cross Z,
+the grid points…
+In Cartesian space?
+Unlike the continuous plane.
+Only the grid points here are integers.
+You get the idea.
+And so… We start from one of our points.
+And we show that you can make a list of these things in order. So, starting at the origin, you go here, and then here.
+Here… And then here… oh, this line is too thick.
+And then… you can keep going.
+Like… this.
+In this sort of spiral pattern.
+And you can visually appreciate that this spiral pattern is going to hit every single grid point.
+You can then… Show that you can make a function, which…
+Has inputs in the integers.
+and maps to Z across Z.
+With the position of the grid point.
+In this order.
+And that's a surjection.
+So that's, the elegant solution. Here's a different solution.
+Which is not as visually pretty.
+But is maybe more directly based on the stuff that we've been doing, sort of, so far.
+So let's start with this.
+We're gonna create a function.
+This function is not going to be,
+A, this function's not going to be a bijection.
+By any stretch of the imagination. This is going to be, some function iota, from z cross z into the integers Z.
+We're gonna define IOTA AB.
+To be equal to the following.
+We are going to do here, 2 to the A.
+3 to the B.
+If a…
+is greater than or equal to 0, and B is greater than or equal to 0.
+We're gonna do 5 to the A, 7 to the B.
+If A is greater than or equal to 0, and B is strictly less than 0.
+We're going to do 11 to the A.
+13 to the B.
+If A is less than 0 and B is greater than or equal to 0,
+Then we're gonna do 17 to the A, 19 to the B.
+If A is less than 0 and B is less than 0.
+Okay.
+So what is going on here?
+We claim…
+IOTA…
+Sorry, why am I calling this iota? Why am I writing i? It's pretty standard to call some sort of injective function like this iota.
+Mathematics.
+In this case, IOTA is injective.
+Why is Iota injective?
+Observe…
+At 2, 3, 5, 7, 11, 13…
+17 and 19 are all prime.
+Hence the pairwise… GCD… of XY…
+For any distinct pair in that list.
+is 1.
+the element… 1… Appears as the results.
+of… the origin…
+Exclusively?
+All other entries?
+Oh, sorry.
+We're gonna put those in absolute values.
+All other entries?
+Contain as divisors.
+Exclusively.
+powers… Distinct primes.
+Hence, none of them are equal.
+Basically, nothing in this list can result in the same value.
+Because if something is just a multiples of 5s and 7s, it's never going to be a multiples of 17s and 19s, because the greatest common divisor of
+5… Times 7, and 17 times 19.
+is 0. Sorry, is 1. So, they can't have any common factors, meaning they can't be the same.
+So this is an injective function.
+into the naturals.
+We can construct a surge action from N…
+into, Z across Z… by taking… the elements… in the image of I.
+IOTA, sorry.
+And mapping.
+Mmm… to there.
+pre-image…
+All other elements… of the naturals.
+Or sent to the origin.
+So since the… all the elements of the…
+Cartesian product of the integers got mapped into n, we can just map them all back into the
+crossbody to the integers, all of them had pre-images, so all of them get mapped onto, and then anything else in N, we just send it to the origin.
+This is a surjection.
+Meaning Z cross Z.
+is… comfortable.
+It's less visually pleasing than this.
+But it is… Immediately obvious from the number of theoretic facts about primes and things.
+So both are valid.
+And this has various corollaries.
+N cross n is countable?
+Why? Because it's a strict subset of Z equals C.
+Also, Z cross… Z set minus… Zero.
+is countable.
+Again.
+This is a strict subset.
+of Z across Z.
+And then here's the big core there, the one that upsets us the most.
+The rationals.
+are accountable.
+Now, there's a pretty classic argument about this using, another Kanto diagonalization.
+The visual of that has made its way into…
+many fun internet videos, which I'm sure you can watch. Unfortunately, our proof is going to be far more trivial.
+Rational numbers.
+have numerators.
+NZ.
+And denominators… In ZSET minus 0.
+We can therefore represent rational numbers.
+as ordered pairs… In Z cross… Z set minus 0.
+Now, it should be noted…
+That the rationals don't fully…
+Obviously, you can simplify rational numbers.
+So, Z cross Z set minus 0 is actually
+feeling… it feels like it's bigger than the rationals, and in a sense, it can feel like it is. It's certainly a strict subset.
+If you're really doing your rationals, but…
+It doesn't actually matter, because they're all countably infinite.
+So the rationals are countably infinite as well. And this is the big, sort of, kicker here, because the rationals have lots of properties that the integers and the naturals don't have. The rationals are dense.
+In the real numbers?
+the rationals…
+feel like they just should be a lot bigger, but they're not even as big as Z crosses.
+Though, of course, they're all the same, infinitely large.
+That's what we've shown here. And that sort of hurts sometimes when you think about it.
+But… It's assuredly true.
+Okay, there's one last thing we're gonna do here.
+I've discussed previously
+I suppose. Let's actually, do one more thing.
+the…
+Countable union.
+Countable sets…
+is countable.
+What does that mean, realistically?
+if… The set AN is countable.
+For all and in the integers.
+then the union… Hmm… I equals 1.
+Sorry, the union over.
+in the naturals of AN.
+It is comfortable.
+That's pretty huge.
+But again, this is just a corollary of the Z cross Z argument.
+We're gonna use this…
+To make one other conclusion here.
+The set of algebraic… numbers, which we're gonna write as calligraphic A.
+is countable.
+Let's recall what, A is.
+The number is algebraic.
+If it is… the solution?
+To a polynomial.
+With integer coefficients.
+Otherwise, it is said to be…
+transcendental.
+So let's do the proof here.
+a degree K polynomial.
+is representable as… an element…
+of Z to the K.
+Plus one.
+Why is that?
+It's because, you've got, let's say, a…
+X to the K, A1 to X to the… K plus 1… sorry, K.
+plus A2, X to the K minus 1, plus… Plus… Yay!
+Okay… X.
+plus AK plus 1.
+That's a degree K polynomial.
+We previously showed…
+the polynomials…
+of degree… Okay?
+At most…
+Okay, roots…
+Let SK be the… Set of all… Birds of degree… Okay… Polynomials.
+SK is the union.
+of…
+finites.
+sets of order… Okay.
+Because each solution set has at most K elements in it.
+And how many polynomials are there?
+Over countably many polynomials.
+Which are in zk plus 1.
+Thus… SK is countable.
+Because it's a countable union of countable sets.
+Additionally.
+the union… over all K in N.
+of SK…
+is a countable union of countable sets, and it gives you every single solution of every single degree K polynomial for any degree K.
+Which is… what we wanted.
+So the algebraic numbers… are also counted.
+That's a lot to… Suggest?
+So all roots of all polynomials are countable, so we're talking about, like, not only is it that the…
+Rational numbers are accountable, but, like, things that have the behavior like the square root of 2, the nth root of…
+6, all of these numbers, you just take them all together. That's a lot of irrational numbers, in fact.
+That collection is itself also countable.
+So, the next question, of course, is…
+Is anything… Not… Countable?
+And the answer is yes, and we'll talk about
+That next time, as you might predict, the reels, in fact, are not accountable.
+Oh, I forgot to set a timer for how long I've been talking.
+So, hopefully I didn't go too far over time, but we're gonna stop there, because that is what I wanted to finish over this video lecture. So, thank you for sticking around, and I will see you all after break.
